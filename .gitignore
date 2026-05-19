@@ -1,0 +1,22 @@
+# Xcode user state
+**/xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# Build output
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods / SPM (not used here, but defensive)
+Pods/
+.build/
+Package.resolved
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.swiftpm/
